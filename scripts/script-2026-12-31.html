@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>AI Code Review: 5 Tools That Catch Bugs Before Merge</title></head>
+<body style="font-family:system-ui,Arial;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.7">
+<a href="../index.html">&larr; All scripts</a><h1>AI Code Review: 5 Tools That Catch Bugs Before Merge</h1>
+<p style="font-style:italic;color:#666">"Hook: Most bugs slip through because teammates skim diffs under deadline pressure. AI code review reads every line of every pull request and flags the issues humans miss, before a single user sees them."</p>
+<div><p>Hook: Most bugs slip through because teammates skim diffs under deadline pressure. AI code review reads every line of every pull request and flags the issues humans miss, before a single user sees them.</p>
+<h2>Why This Matters</h2>
+<p>A reviewer with twenty open pull requests cannot catch a missing null check, a leaked secret, or a slow query on every pass. AI code review does not get tired. It checks every diff against your style rules, security patterns, and test coverage, then leaves inline comments right where the fix belongs. The result is fewer rollbacks, faster merges, and developers who learn from specific feedback instead of vague approvals.</p>
+<h2>1. GitHub Copilot Code Review</h2>
+<p>Built right into GitHub pull requests, Copilot reviews diffs automatically and suggests concrete patches. It understands repo context, flags obvious bugs, and can be enabled per repository in minutes. Keep human review mandatory for architecture and business logic.</p>
+<h2>2. CodeRabbit</h2>
+<p>CodeRabbit goes deeper on line-by-line review with summaries, sequence diagrams, and conversational replies. It catches security issues, performance traps, and missing tests, and learns your team preferences from past feedback. Best for teams that want detailed PR discussions without extra meetings.</p>
+<h2>3. Greptile</h2>
+<p>Greptile indexes your entire codebase, not just the changed files, so it spots when a new edit breaks an unrelated module. It is built for fast-moving repositories where cross-file regressions are the real risk. Ask it questions in plain English to trace how a function is used.</p>
+<h2>4. Qodo Merge</h2>
+<p>Formerly PR-Agent, Qodo Merge offers self-hosted and cloud review with customizable checklists, test generation, and a concise summary of what a pull request actually changes. Strong choice when compliance requires code to stay inside your own infrastructure.</p>
+<h2>5. n8n + Claude or GPT + GitHub Webhook</h2>
+<p>For full control, wire a GitHub pull-request webhook into n8n, send the diff to an LLM with your review rubric, and post the findings back as a PR comment. Add a Slack alert for high-severity issues. This route costs little, runs on your schedule, and plugs into tools your team already uses.</p>
+<h2>How to Pick the Right One</h2>
+<p>Start with the tool that installs in your current hosting platform with zero new workflow. Solo developers and small teams do well with Copilot Code Review. Teams handling large shared codebases should compare CodeRabbit and Greptile on regression detection. Choose self-hosted or n8n when privacy or custom rules matter more than setup speed. Always measure false-positive rate after two weeks.</p>
+<h2>Automation Tip</h2>
+<p>Write a REVIEW_RULES.md file in your repo and feed it to whichever tool you pick. List your security checks, naming conventions, and the files that need a human sign-off. Then automate the boring pass: style, secrets, obvious null bugs, and missing tests, so your team spends its attention on design decisions.</p>
+<h2>CTA</h2>
+<p>Pick one pull request this week and run an AI reviewer on it alongside a human reviewer. Compare the comments side by side, keep what catches real bugs, and mute the noise. Subscribe for more practical AI automation walkthroughs, and drop your review stack in the comments.</p></div></body></html>
